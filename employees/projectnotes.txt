@@ -1,0 +1,33 @@
+ pip install djangorestframework-simplejwt
+ ----------------------------------------
+ this packege provides JWT authentication for django restframework
+
+from  django.contib.auth.user.models import User
+--------------------------------------------------
+ for creating register api we use built in User Model instead of 
+ storing password in our employee model
+
+ create_user():-
+ ---------------
+ hashes the password befor storing it, never save raw password directly
+ 
+ Access Token:-used to access protected APIs
+ RefreshToken:used to obtain a new access Token
+
+1.Installed simple JWT
+2.configured JWT authentication in setting.py
+3.created registration api
+4.used create_user() for password hashing
+5.created login APIs
+6.genereted access and refresh token
+7.added authentication url
+8.successfully tested registration
+9.successfully tested login
+
+*protect emplloyee APIs using JWT authentication
+-------------------------------------------------
+
+after this only users with valid JWT access token can view , add,delete,update employee records
+
+
+
